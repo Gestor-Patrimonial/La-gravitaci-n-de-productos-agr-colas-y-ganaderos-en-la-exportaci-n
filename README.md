@@ -1,1 +1,2 @@
-# La-gravitaci-n-de-productos-agr-colas-y-ganaderos-en-la-exportaci-n
+# La-gravitación-de-productos-agrícolas-y-ganaderos-en-la-exportación
+El desarrollo de las curvas que miden la gravitación de los productos agrícolas y ganaderos es recíproco; a medida que el proceso agrícola cobró firmeza el porcentaje que representa en la exportación el valor de sus productos crece en la misma medida que decrecen los ganaderos. Poco después de 1900 ambas curvas se cruzan y solamente se registran variaciones relativas en concordancia con la guerra 1914/18.
